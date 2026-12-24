@@ -5,8 +5,12 @@
 
 <h2 align="center">Murkwire</h2>
 
+
+<a href="https://github.com/murkwire/murkium"><strong>Murkium »</strong></a>
+<a href="https://github.com/murkwire/murkhole"><strong>Murkhole »</strong></a>
+
   <p align="center">
-    We create a multitude of FOSS projects, for you.
+    We work on a multitude of FOSS projects, for you.
   </p>
 </div>
 
